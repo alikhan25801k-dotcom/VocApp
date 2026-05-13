@@ -1,0 +1,8 @@
+{
+  "name": "Vocat",
+  "description": "A feature-rich vocabulary learning application with many gamified modes including Flashcards, Wordle, Whack-a-Word, Memory Matrix, Gravity Drop, and Smart Review (SRS).",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
